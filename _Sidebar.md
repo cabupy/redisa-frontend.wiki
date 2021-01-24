@@ -1,4 +1,5 @@
 * Home
 * Documentación
-  * Endpoints 
+  1. Endpoints
+  1. Web Services 
 * Extras
